@@ -1,0 +1,139 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nextcent — Creative Community</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header>
+        <div class="logo-block">
+          <img class="logo" src="./Logo (3).png" alt="Nextcent logo" />
+          <h1>Nextcent</h1>
+        </div>
+        <nav>
+          <ul class="main-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Service</a></li>
+            <li><a href="#features">Feature</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#testimonial">Testimonial</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="actions">
+          <button class="btn btn-white" id="btnLogin">Login</button>
+          <button class="btn btn-green" id="btnSignup">Sign Up</button>
+        </div>
+      </header>
+
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Lessons and insights <span>from 8 years</span></h1>
+          <p>Where to grow your business as a photographer: site or social media?</p>
+          <div class="hero-buttons">
+            <button class="btn btn-green" id="btnRegister">Register</button>
+            <button class="btn btn-outline" id="btnAnchorDemo">Get a Demo</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-img" src="./Illustration.png" alt="Illustration" />
+          <img class="hero-dot" src="./Dot.png" alt="Decor dot" />
+        </div>
+      </section>
+
+      <section id="services" class="cards">
+        <article class="card">
+          <h2>Community growth</h2>
+          <p>Automate membership onboarding and keep engagement above 80%.</p>
+        </article>
+        <article class="card">
+          <h2>Business insights</h2>
+          <p>AI-driven analytics for creative teams and client collaboration.</p>
+        </article>
+        <article class="card">
+          <h2>24/7 support</h2>
+          <p>Expert live support is always available for strategy help.</p>
+        </article>
+      </section>
+
+      <section id="features" class="feature-grid">
+        <div class="feature-block">
+          <h2>Our Clients</h2>
+          <p>We have been working with some Fortune 500+ clients.</p>
+        </div>
+        <div class="feature-block">
+          <h2>One platform</h2>
+          <p>Manage your entire community in a single system.</p>
+        </div>
+        <div class="feature-block">
+          <h2>Unusual case study</h2>
+          <p>The unseen of spending three years at Pixelgrade. Take your brand to the next level.</p>
+        </div>
+      </section>
+
+      <section class="info-panel">
+        <div class="info-text">
+          <h2>Helping a local <span>business reinvent itself</span></h2>
+          <p>We reached here with our hard work and dedication.</p>
+          <button class="btn btn-green" id="btnLearnMore">Learn More</button>
+        </div>
+        <img class="info-img" src="./Counts.png" alt="Counts" />
+      </section>
+
+      <section id="testimonial" class="testimonial">
+        <h2>Caring is the new marketing</h2>
+        <p>The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and more.</p>
+        <img class="testimonial-img" src="./Frame 15.png" alt="Blog" />
+      </section>
+
+      <section id="product" class="cta">
+        <h2>Pellentesque suscipit fringilla libero eu.</h2>
+        <button class="btn btn-green" id="btnDemo">Get a Demo</button>
+      </section>
+
+      <section id="faq" class="faq">
+        <h2>FAQ</h2>
+        <details><summary>How can I start?</summary><p>Click Sign Up or Register and fill the form.</p></details>
+        <details><summary>Do you offer custom plans?</summary><p>Yes, reach out via the form below and we’ll create a plan for you.</p></details>
+        <details><summary>Is there a free trial?</summary><p>Yes, a 14-day free trial for all features.</p></details>
+      </section>
+
+      <footer>
+        <div class="footer-col">
+          <img class="logo" src="./Logo.png" alt="Nextcent logo" />
+          <p>Copyright © 2020 Nexcent ltd.</p>
+          <p>All rights reserved</p>
+          <img class="social" src="./Social Links.png" alt="Social links" />
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul><li>About us</li><li>Blog</li><li>Contact us</li><li>Pricing</li><li>Testimonials</li></ul>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <ul><li>Help center</li><li>Terms of service</li><li>Legal</li><li>Privacy policy</li><li>Status</li></ul>
+        </div>
+        <div class="footer-col">
+          <h5>Stay up to date</h5>
+          <form id="subscribeForm">
+            <input type="email" id="newsletterEmail" required placeholder="Your email address" />
+            <button type="submit" class="btn btn-outline">Subscribe</button>
+          </form>
+        </div>
+      </footer>
+    </div>
+
+    <div id="modal" class="modal hidden" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">×</button>
+        <h3 id="modalTitle">Modal</h3>
+        <p id="modalMessage">Action message</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
